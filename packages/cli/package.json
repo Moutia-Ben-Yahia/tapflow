@@ -43,9 +43,9 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "typecheck": "tsc --noEmit",
-    "dev": "tsx src/index.ts",
+    "dev": "node init && tsx src/index.ts",
     "test": "vitest run",
     "lint": "eslint src",
     "postinstall": "node bin/postinstall.js"
